@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Animated pixel-art portrait and name 404mohits" src="assets/header-light.svg">
+</picture>
+
 ## Hi there 👋
 
 <!--

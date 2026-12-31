@@ -1,0 +1,11 @@
+{
+  "name": "404mohits-profile-readme",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
